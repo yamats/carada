@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+<div class="card">
+
+<p class="header-text">
+Republic of the Philippines<br>
+Laguna State Polytechnic University<br>
+Province of Laguna<br>
+College of Computer Studies
+</p>
+
+<h2>Student Registration</h2>
+
+<form id="registrationForm">
+
+<div class="form-group">
+<i class="fa fa-user"></i>
+<input type="text" id="firstName" required>
+<label>First Name *</label>
+<small class="error"></small>
+</div>
+
+<div class="form-group">
+<i class="fa fa-user"></i>
+<input type="text" id="middleName">
+<label>Middle Name</label>
+<small class="error"></small>
+</div>
+
+<div class="form-group">
+<i class="fa fa-user"></i>
+<input type="text" id="lastName" required>
+<label>Last Name *</label>
+<small class="error"></small>
+</div>
+
+<div class="form-group">
+<i class="fa fa-graduation-cap"></i>
+<select id="course" required>
+<option value=""></option>
+<option>BS Computer Science</option>
+<option>BS Information Technology</option>
+<option>BS Information Systems</option>
+</select>
+<label>Course *</label>
+<small class="error"></small>
+</div>
+
+<div class="form-group">
+<i class="fa fa-lock"></i>
+<input type="password" id="password" required>
+<label>Password *</label>
+<div id="strengthText"></div>
+<div id="strengthMeter"></div>
+<small class="error"></small>
+</div>
+
+<div class="form-group gender-group">
+<label>Gender *</label>
+<div>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+</div>
+<small class="error"></small>
+</div>
+
+<div class="form-group terms-group">
+<i class="fa fa-check-circle"></i>
+<input type="checkbox" id="terms">
+<label>I accept Terms & Conditions *</label>
+<small class="error"></small>
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
